@@ -7,7 +7,7 @@ const dietSchema = new mongoose.Schema({
   eveningSnack: String,
   dinner: String,
   hydration: String, // e.g. "Drink 8–10 glasses of water"
-});
+});//
 
 const exerciseSchema = new mongoose.Schema({
   activities: [String], // e.g. ["Walking 30 minutes daily", "Swimming"]
